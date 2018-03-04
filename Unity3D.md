@@ -1,1 +1,1 @@
-.
+L'idée de l'utilisation d'Unity3D pour cette application est séduisante car son moteur graphique permet un affichage sans aucun problème des points.
