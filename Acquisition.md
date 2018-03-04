@@ -5,7 +5,8 @@ Les données à utiliser sont : l'angle et la distance du Lidar ainsi que l'angl
 On a fait le choix d'utiliser le logiciel Unity3D car il permet l'utilisation des codes C# et sa communauté est importante.
 
 Le première chose faites était de chercher s'il existe déjà une application sous unity3D répondant au problème. 
-Malheureusement, les seuls programme préexistant étaient l'affichage d'un nuage de point via un fichier. 
+Malheureusement, les seul programmes préexistant étaient l'affichage d'un nuage de point via un fichier.
+Notre but étant de l'affichage en temps réel, il nous fallait un programme différent. 
 
 
 
