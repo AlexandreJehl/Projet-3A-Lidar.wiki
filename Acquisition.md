@@ -6,7 +6,10 @@ On a fait le choix d'utiliser le logiciel Unity3D car il permet l'utilisation de
 
 Le première chose faites était de chercher s'il existe déjà une application sous unity3D répondant au problème. 
 Malheureusement, les seul programmes préexistant étaient l'affichage d'un nuage de point via un fichier.
-Notre but étant de l'affichage en temps réel, il nous fallait un programme différent. 
+Notre but étant de l'affichage en temps réel, il nous fallait un programme différent.
 
+En utilisant le tutoriel [(clic)](http://catlikecoding.com/unity/tutorials/basics/mathematical-surfaces/) permettant la création d'objet mathématique dynamique, on peut afficher des mesh pour les considérer comme des points en temps réel (fonction vector3).
+
+Maintenant il faut afficher les points du Lidar. Pour ce faire
 
 
